@@ -8,7 +8,7 @@ There's an `.ino` file and a release! **Don't think it's busted — I wrote it w
 
 # The Circuit
 
-![Circuit diagram](Screenshot%20from%202026-12-28%2019-40-49.png)
+![Circuit diagram](circuit.png)
 
 ---
 
@@ -44,7 +44,7 @@ Bir `.ino` dosyası ve bir release var! **Bozuk sanma — kendi ellerimle yazdı
 
 ## Devre
 
-![Devre şeması](Screenshot%20from%202026-12-28%2019-40-49.png)
+![Devre şeması](circuit.png)
 
 ---
 
