@@ -7,4 +7,4 @@ there it is an ino file and a release! **dont think its busted i wrote with my o
 
 # The Circuit:
 
-![Screenshot](images/Screenshot from 2026-12-28 19-40-49.png)
+![Screenshot](Screenshot from 2026-12-28 19-40-49.png)
