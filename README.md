@@ -1,10 +1,65 @@
-# Christmas-box-arduino
-A christmas gift box with circuit and ino file. i know buddy you are happy too :D happy new year 28/12/2026
+# Christmas Box Arduino 🎄
 
-### Where i can get the code???
+A Christmas gift box with a circuit and an `.ino` file. I know buddy, you're happy too :D Happy New Year!
 
-there it is an ino file and a release! **dont think its busted i wrote with my own hands.**
+### Where can I get the code???
 
-# The Circuit:
+There's an `.ino` file and a release! **Don't think it's busted — I wrote it with my own hands.**
 
-![Screenshot](Screenshot from 2026-12-28 19-40-49.png)
+# The Circuit
+
+![Circuit diagram](circuit.png)
+
+---
+
+## Getting Started
+
+1. Download the `.ino` file (or grab the latest **Release**).
+2. Open it in the **Arduino IDE**.
+3. Wire up the circuit as shown above.
+4. Upload to your Arduino and enjoy 🎁
+
+## Requirements
+
+- Arduino board (e.g. Uno/Nano)
+- Components per the circuit diagram
+- Arduino IDE
+
+## License
+
+Do whatever you want with it — it's a gift. 🎅
+
+---
+
+# Türkçe Versiyon 🇹🇷
+
+## Noel Kutusu Arduino 🎄
+
+Bir devre ve `.ino` dosyası içeren bir Noel hediye kutusu. Biliyorum dostum, sen de mutlusun :D Mutlu Yıllar!
+
+### Kodu nereden alabilirim???
+
+Bir `.ino` dosyası ve bir release var! **Bozuk sanma — kendi ellerimle yazdım.**
+
+## Devre
+
+![Devre şeması](circuit.png)
+
+---
+
+### Başlarken
+
+1. `.ino` dosyasını indir (veya en son **Release**'i al).
+2. **Arduino IDE**'de aç.
+3. Devreyi yukarıdaki gibi bağla.
+4. Arduino'na yükle ve keyfine bak 🎁
+
+### Gereksinimler
+
+- Arduino kartı (örn. Uno/Nano)
+- Devre şemasına göre bileşenler
+- Arduino IDE
+
+### Lisans
+
+Ne istersen yap — bu bir hediye. 🎅
