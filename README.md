@@ -8,7 +8,7 @@ There's an `.ino` file and a release! **Don't think it's busted — I wrote it w
 
 # The Circuit
 
-![Circuit diagram](circuit.png)
+![Circuit diagram](Screenshot%20from%202026-12-28%2019-40-49.png)
 
 ---
 
@@ -27,7 +27,8 @@ There's an `.ino` file and a release! **Don't think it's busted — I wrote it w
 
 ## License
 
-Do whatever you want with it — it's a gift. 🎅
+GPL — it's a gift, but the gift keeps on giving. 🎅
+(Share it, modify it, but keep it open under GPL.)
 
 ---
 
@@ -43,7 +44,7 @@ Bir `.ino` dosyası ve bir release var! **Bozuk sanma — kendi ellerimle yazdı
 
 ## Devre
 
-![Devre şeması](circuit.png)
+![Devre şeması](Screenshot%20from%202026-12-28%2019-40-49.png)
 
 ---
 
@@ -62,4 +63,5 @@ Bir `.ino` dosyası ve bir release var! **Bozuk sanma — kendi ellerimle yazdı
 
 ### Lisans
 
-Ne istersen yap — bu bir hediye. 🎅
+GPL — bu bir hediye, ama hediye vermeye devam ediyor. 🎅
+(Paylaş, değiştir, ama GPL altında açık tut.)
